@@ -1,4 +1,4 @@
-# x4-router
+# Phoenix3
 
 X4 independent parent — **routing** (policies, registry). gRPC. Fleet id **2**.
 
